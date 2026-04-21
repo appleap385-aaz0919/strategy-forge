@@ -1,0 +1,5 @@
+{
+  "text": "{\n  \"round_num\": 2,\n  \"team_scores\": {\n    \"Team4_1_Orthodox\": 70,\n    \"Team4_2_Disruptive\": 73,\n    \"Team4_3_Platform\": 68\n  },\n  \"team_summaries\": {\n    \"Team4_1_Orthodox\": \"타 팀 비평에서 캐시플로우 약점이 명시적으로 드러남.\",\n    \"Team4_2_Disruptive\": \"AI 비용 곡선 주장은 강하나, 기존 플레이어의 반격 시나리오 미흡을 지적받음.\",\n    \"Team4_3_Platform\": \"파트너 의존도와 조달 리드타임 미정량화가 약점으로 부각.\"\n  },\n  \"round_notes\": \"Round 2 — 상호 비평 라운드. 각 팀의 약점이 구조적으로 드러남. 다음 라운드 방어 품질이 관건.\",\n  \"early_exit_recommendation\": false\n}",
+  "input_tokens": 2800,
+  "output_tokens": 300
+}

@@ -1,0 +1,5 @@
+{
+  "text": "# 시장성 분석 보고서 (초안 v1)\n\n## 1. 시장 정의\n국내 K-12 교육용 AI SaaS 시장.\n\n## 2. TAM/SAM/SOM\n- TAM: 약 2조원 (국내 학원/학교 IT 지출 일부)\n- SAM: 약 4000억원\n- SOM: 약 100억원\n\n## 3. CAGR\n연 15% 성장 예상.\n\n## 4. 경쟁사\n아이스크림에듀, 매쓰홀릭, 콴다, 비상교육.\n\n## 5. 고객 분석\n교사 및 학원 강사.\n\n## 6. 결론\n시장 매력도 높음.\n\n*산식과 출처는 다음 버전에 보강 예정.*\n\n```json\n{\n  \"tam_usd\": 1600000000,\n  \"sam_usd\": 320000000,\n  \"som_usd\": 8000000,\n  \"cagr_pct\": 15,\n  \"top_competitors\": [\n    {\"name\": \"아이스크림에듀\", \"country\": \"KR\", \"model\": \"B2B2C\", \"funding_usd\": 0},\n    {\"name\": \"콴다\", \"country\": \"KR\", \"model\": \"B2C\", \"funding_usd\": 80000000}\n  ],\n  \"positioning_axes\": [\"가격\", \"자동화 수준\"],\n  \"attractiveness_score\": {\"size\": 3, \"growth\": 4, \"competition\": 2, \"profit\": 3, \"difficulty\": 3, \"overall\": 3.0},\n  \"references\": [\n    {\"title\": \"에듀테크 시장 개요 (블로그)\", \"publisher\": \"tech-blog\", \"year\": 2023, \"url\": \"https://example.com/blog\", \"grade\": \"D\"}\n  ]\n}\n```",
+  "input_tokens": 2400,
+  "output_tokens": 1800
+}

@@ -1,0 +1,5 @@
+{
+  "text": "{\n  \"round_num\": 1,\n  \"team_scores\": {\n    \"Team4_1_Orthodox\": 60,\n    \"Team4_2_Disruptive\": 62,\n    \"Team4_3_Platform\": 58\n  },\n  \"team_summaries\": {\n    \"Team4_1_Orthodox\": \"정면 경쟁·B2B 정공법은 견고하나 초기 캐시플로우 리스크가 큼.\",\n    \"Team4_2_Disruptive\": \"'무제한 구독' 카테고리 창출은 매력적이나 AI 비용·저작권 리스크 구체성 부족.\",\n    \"Team4_3_Platform\": \"공공 연계는 진입장벽 강화 효과 있으나 조달 지연 리스크와 의존도가 높음.\"\n  },\n  \"round_notes\": \"Round 1 — 각 팀이 독립 발표. 초기 단계라 모두 60점 내외. 쟁점은 초기 캐시플로우, AI 비용 구조, 공공 조달 의존도.\",\n  \"early_exit_recommendation\": false\n}",
+  "input_tokens": 2400,
+  "output_tokens": 320
+}

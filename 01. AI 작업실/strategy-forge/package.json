@@ -1,0 +1,16 @@
+{
+  "name": "strategy-forge",
+  "private": true,
+  "version": "0.1.0",
+  "description": "신사업 전략 검토 멀티 에이전트 시스템",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @strategy-forge/web dev",
+    "build:web": "pnpm --filter @strategy-forge/web build",
+    "lint": "pnpm --filter @strategy-forge/web lint"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

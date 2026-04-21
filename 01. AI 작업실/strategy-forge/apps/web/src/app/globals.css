@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------------------------------------------------------
+ * Pretendard Variable — optimal Korean/Latin subset.
+ * Self-hosted via CDN (fast, no Google Fonts dependency).
+ * ------------------------------------------------------------------------ */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap");
+
+:root {
+  --color-bg: 250 250 249;
+  --color-surface: 255 255 255;
+  --color-border: 231 229 228;
+  --color-ink: 28 25 23;
+  --color-muted: 87 83 78;
+  --color-brand: 67 56 202;
+  --color-accent: 8 145 178;
+}
+
+html {
+  font-feature-settings: "ss01", "ss02", "cv01", "cv11";
+}
+
+body {
+  color: rgb(var(--color-ink));
+  background: rgb(var(--color-bg));
+  font-feature-settings: "kern", "liga", "calt";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Korean content: prevent mid-word breaks */
+:where(p, li, dd, dt, span, div) {
+  word-break: keep-all;
+}
+
+/* ---------------------------------------------------------------------------
+ * Reusable component layers
+ * ------------------------------------------------------------------------ */
+@layer components {
+  .sf-card {
+    @apply rounded-xl border border-ink-200 bg-white p-5 shadow-sm;
+  }
+
+  .sf-card-hover {
+    @apply sf-card transition-all hover:border-brand-300 hover:shadow-md;
+  }
+
+  .sf-panel {
+    @apply rounded-lg bg-ink-50 p-4;
+  }
+
+  .sf-btn-primary {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg bg-brand-700 px-4 py-2 text-sm font-medium text-white shadow-sm transition-all hover:bg-brand-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-300/40 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .sf-btn-secondary {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-ink-200 bg-white px-4 py-2 text-sm font-medium text-ink-800 transition-all hover:border-ink-300 hover:bg-ink-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-brand-300/30 disabled:opacity-60;
+  }
+
+  .sf-btn-ghost {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg px-3 py-1.5 text-sm font-medium text-ink-600 transition-all hover:bg-ink-100 hover:text-ink-900;
+  }
+
+  .sf-btn-danger {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-danger-200 bg-white px-3 py-1.5 text-sm font-medium text-danger-700 transition-all hover:bg-danger-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-danger-500/20;
+  }
+
+  .sf-pill {
+    @apply inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-medium;
+  }
+  .sf-pill-brand {
+    @apply sf-pill border-brand-200 bg-brand-50 text-brand-800;
+  }
+  .sf-pill-success {
+    @apply sf-pill border-success-200 bg-success-50 text-success-700;
+  }
+  .sf-pill-warning {
+    @apply sf-pill border-warning-200 bg-warning-50 text-warning-700;
+  }
+  .sf-pill-danger {
+    @apply sf-pill border-danger-200 bg-danger-50 text-danger-700;
+  }
+  .sf-pill-muted {
+    @apply sf-pill border-ink-200 bg-ink-50 text-ink-700;
+  }
+
+  .sf-input {
+    @apply w-full rounded-lg border border-ink-200 bg-white px-3 py-2 text-sm text-ink-900 placeholder:text-ink-400 focus:border-brand-500 focus:outline-none focus:ring-4 focus:ring-brand-300/20;
+  }
+
+  .sf-label {
+    @apply mb-1.5 block text-sm font-medium text-ink-800;
+  }
+
+  .sf-hint {
+    @apply mt-1 text-xs text-ink-500;
+  }
+
+  .sf-mono {
+    @apply font-mono text-[0.8em] tracking-tight;
+  }
+
+  .sf-skeleton {
+    background: linear-gradient(
+      90deg,
+      rgb(var(--color-border) / 0.5) 0%,
+      rgb(var(--color-border) / 0.8) 50%,
+      rgb(var(--color-border) / 0.5) 100%
+    );
+    background-size: 200% 100%;
+    @apply animate-shimmer rounded-md;
+  }
+
+  .sf-section-title {
+    @apply text-xs font-semibold uppercase tracking-wider text-ink-500;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Print — report-only export (preserved from v1)
+ * ------------------------------------------------------------------------ */
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+  html,
+  body {
+    background: #ffffff !important;
+  }
+  .report-no-print,
+  header,
+  aside,
+  nav,
+  footer,
+  button {
+    display: none !important;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .report-print-area,
+  .report-print-area * {
+    visibility: visible;
+  }
+  .report-print-area {
+    position: absolute !important;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+  .report-prose h1,
+  .report-prose h2,
+  .report-prose h3 {
+    page-break-after: avoid;
+  }
+  .report-prose table,
+  .report-prose blockquote,
+  .report-prose ul,
+  .report-prose ol {
+    page-break-inside: avoid;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

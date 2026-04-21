@@ -1,0 +1,5 @@
+{
+  "text": "{\n  \"round_num\": 3,\n  \"team_scores\": {\n    \"Team4_1_Orthodox\": 80,\n    \"Team4_2_Disruptive\": 82,\n    \"Team4_3_Platform\": 77\n  },\n  \"team_summaries\": {\n    \"Team4_1_Orthodox\": \"방어 라운드에서 캐시플로우 대응(시범학교 유료화 전환)을 설득력 있게 제시.\",\n    \"Team4_2_Disruptive\": \"AI 비용 구조를 단위경제로 재무 정량화 — 강함.\",\n    \"Team4_3_Platform\": \"민간 B2B 우선 전략을 병행하여 조달 의존도 완화.\"\n  },\n  \"round_notes\": \"Round 3 — 각 팀 방어 품질이 모두 향상. 점수 80±2 수렴. 이제 벤치마킹 라운드에서 누가 타 팀 강점을 더 잘 흡수하느냐가 관건.\",\n  \"early_exit_recommendation\": false\n}",
+  "input_tokens": 3200,
+  "output_tokens": 320
+}

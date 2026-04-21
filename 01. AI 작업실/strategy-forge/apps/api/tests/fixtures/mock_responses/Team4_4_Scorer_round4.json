@@ -1,0 +1,5 @@
+{
+  "text": "{\n  \"round_num\": 4,\n  \"team_scores\": {\n    \"Team4_1_Orthodox\": 86,\n    \"Team4_2_Disruptive\": 89,\n    \"Team4_3_Platform\": 83\n  },\n  \"team_summaries\": {\n    \"Team4_1_Orthodox\": \"플랫폼(4-3)의 공공 연계 요소를 GTM에 흡수. 중기 로드맵이 명확해짐.\",\n    \"Team4_2_Disruptive\": \"정공법(4-1)의 B2B 캐시플로우 로직 + 플랫폼 네트워크 효과를 ERRC에 결합. 종합 경쟁력 상승.\",\n    \"Team4_3_Platform\": \"파괴적 혁신의 Low-end 진입 속도를 파트너 GTM에 적용 — 진입 속도 개선.\"\n  },\n  \"round_notes\": \"Round 4 — 벤치마킹 라운드. Team 4-2가 타 팀 장점을 가장 효과적으로 흡수하며 89점 도달. Round 5에서 90 돌파 가능성.\",\n  \"early_exit_recommendation\": false\n}",
+  "input_tokens": 3600,
+  "output_tokens": 340
+}

@@ -1,0 +1,5 @@
+{
+  "text": "{\n  \"total_score\": 58,\n  \"passed\": false,\n  \"section_scores\": {\n    \"assumptions\": 12,\n    \"financial_model\": 10,\n    \"unit_economics\": 12,\n    \"risk_sensitivity\": 8,\n    \"decision_logic\": 16\n  },\n  \"critical_issues\": [\n    {\"section\": \"Unit Economics\", \"issue\": \"CAC가 근거 없이 20,000원 설정 — 디지털 광고 CPL·전환율 기반 산식 필요\"},\n    {\"section\": \"3시나리오\", \"issue\": \"Bear/Base/Bull 구조적 차별화 없이 단순 배수만 다름\"},\n    {\"section\": \"민감도\", \"issue\": \"섹션 자체 부재\"},\n    {\"section\": \"리스크\", \"issue\": \"AI 저작권·개보법·학교 보안 심사 리스크 미반영\"}\n  ],\n  \"minor_issues\": [\n    {\"section\": \"Gross Margin\", \"issue\": \"80% 근거 없음 — AI 추론 비용 계상 필요\"}\n  ],\n  \"must_fix_top3\": [\n    \"CAC를 디지털 광고 CPL·전환율 기반으로 산식 공개하여 재산정\",\n    \"3시나리오 간 성장 동력·채널 구성이 구조적으로 달라지도록 재설계\",\n    \"민감도 분석(이탈률/CAC/단가 ±20%)과 리스크 정량화 섹션 추가\"\n  ],\n  \"rework_guide\": \"재무 가정의 근거를 명시하고 3시나리오가 실질적으로 다른 가정을 반영하도록 재작업하세요. 민감도·리스크 섹션을 반드시 추가하세요.\"\n}",
+  "input_tokens": 3200,
+  "output_tokens": 560
+}

@@ -1,0 +1,5 @@
+{
+  "text": "{\n  \"total_score\": 91,\n  \"passed\": true,\n  \"section_scores\": {\n    \"realism\": 22,\n    \"logic\": 18,\n    \"market_fit\": 18,\n    \"stakeholder\": 14,\n    \"risk\": 9,\n    \"executability\": 10\n  },\n  \"critical_issues\": [],\n  \"minor_issues\": [\n    {\"section\": \"Kill Criteria\", \"issue\": \"개인 구독 이탈률 임계치 수치 모호\"}\n  ],\n  \"must_fix_top3\": [],\n  \"rework_guide\": \"\"\n}",
+  "input_tokens": 3200,
+  "output_tokens": 240
+}

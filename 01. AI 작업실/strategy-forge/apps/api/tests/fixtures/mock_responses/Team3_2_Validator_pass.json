@@ -1,0 +1,5 @@
+{
+  "text": "{\n  \"total_score\": 91,\n  \"passed\": true,\n  \"section_scores\": {\n    \"assumptions\": 23,\n    \"financial_model\": 23,\n    \"unit_economics\": 18,\n    \"risk_sensitivity\": 14,\n    \"decision_logic\": 13\n  },\n  \"critical_issues\": [],\n  \"minor_issues\": [\n    {\"section\": \"개인 LTV/CAC\", \"issue\": \"2.1은 업계 벤치마크(3.0) 미달 — 조건부 Go 권고가 적절\"}\n  ],\n  \"must_fix_top3\": [],\n  \"rework_guide\": \"\"\n}",
+  "input_tokens": 4400,
+  "output_tokens": 300
+}

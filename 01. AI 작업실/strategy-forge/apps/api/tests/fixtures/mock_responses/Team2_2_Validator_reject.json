@@ -1,0 +1,5 @@
+{
+  "text": "{\n  \"total_score\": 62,\n  \"passed\": false,\n  \"section_scores\": {\n    \"sources\": 8,\n    \"consistency\": 15,\n    \"completeness\": 12,\n    \"logic\": 14,\n    \"bias\": 13\n  },\n  \"critical_issues\": [\n    {\"section\": \"TAM/SAM/SOM\", \"issue\": \"산식과 원천 데이터 미공개 — 계산 재현 불가\"},\n    {\"section\": \"출처\", \"issue\": \"출처 1건이 블로그(D등급)로 수치 근거로 사용됨\"},\n    {\"section\": \"경쟁사\", \"issue\": \"Top5 요구인데 4개만 나열, 투자·매출 수치 누락\"},\n    {\"section\": \"규제\", \"issue\": \"개인정보·학교 보안 심사 등 진입장벽 섹션 부재\"}\n  ],\n  \"minor_issues\": [\n    {\"section\": \"CAGR\", \"issue\": \"성장률 15%의 근거 연도·기간 불명확\"},\n    {\"section\": \"포지셔닝\", \"issue\": \"White Space 식별 미흡\"}\n  ],\n  \"must_fix_top3\": [\n    \"TAM/SAM/SOM을 Top-Down + Bottom-Up 양방향으로 산식과 함께 공개\",\n    \"모든 수치에 A 또는 B등급 출처를 붙이고 D등급 자료는 전부 제거\",\n    \"Top5 경쟁사 완성 + 매출·투자 수치 공시 기반으로 추가\"\n  ],\n  \"rework_guide\": \"산식 공개, 출처 등급 상향, 경쟁사 보강, 규제/진입장벽 섹션 추가 후 재제출하세요.\"\n}",
+  "input_tokens": 2600,
+  "output_tokens": 620
+}

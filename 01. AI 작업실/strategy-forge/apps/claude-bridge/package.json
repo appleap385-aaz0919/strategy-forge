@@ -1,0 +1,21 @@
+{
+  "name": "@strategy-forge/claude-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Node.js HTTP bridge exposing Claude Agent SDK (OAuth) to the Python backend. For demo/dev use only.",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.84",
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.0"
+  }
+}

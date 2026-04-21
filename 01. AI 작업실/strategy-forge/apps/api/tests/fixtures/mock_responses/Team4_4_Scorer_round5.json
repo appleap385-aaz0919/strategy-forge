@@ -1,0 +1,5 @@
+{
+  "text": "{\n  \"round_num\": 5,\n  \"team_scores\": {\n    \"Team4_1_Orthodox\": 89,\n    \"Team4_2_Disruptive\": 92,\n    \"Team4_3_Platform\": 86\n  },\n  \"team_summaries\": {\n    \"Team4_1_Orthodox\": \"최종안이 매우 탄탄하나 카테고리 재정의 관점이 상대적으로 약함.\",\n    \"Team4_2_Disruptive\": \"ERRC + B2B 캐시플로우 + 파트너 GTM을 통합한 최종안. 92점으로 최고점.\",\n    \"Team4_3_Platform\": \"공공 연계와 네트워크 효과 논리는 견고하나 초기 속도 한계 여전.\"\n  },\n  \"round_notes\": \"Round 5 — 최종 재평가. Team 4-2가 타 팀 강점을 흡수하며 92점으로 90점 돌파. 승자 확정.\",\n  \"early_exit_recommendation\": true\n}",
+  "input_tokens": 4000,
+  "output_tokens": 340
+}

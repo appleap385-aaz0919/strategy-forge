@@ -1,0 +1,5 @@
+{
+  "text": "{\n  \"total_score\": 92,\n  \"passed\": true,\n  \"section_scores\": {\n    \"sources\": 23,\n    \"consistency\": 23,\n    \"completeness\": 18,\n    \"logic\": 14,\n    \"bias\": 14\n  },\n  \"critical_issues\": [],\n  \"minor_issues\": [\n    {\"section\": \"경쟁사\", \"issue\": \"엘리스 매출 공시가 최신(2024)이 아닌 2023 기준 — 업데이트 권장\"}\n  ],\n  \"must_fix_top3\": [],\n  \"rework_guide\": \"\"\n}",
+  "input_tokens": 3400,
+  "output_tokens": 280
+}
